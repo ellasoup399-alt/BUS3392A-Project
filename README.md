@@ -8,7 +8,7 @@
 ### Group Members
 
 - Vanessa Nguyen
-- [Teammate's Full Name]
+- Teammate
 
 ### Project Overview
 
@@ -66,7 +66,6 @@ game popularity, customer satisfaction, and player engagement.
 - Google Colab
 - Python
 - Pandas
-- NumPy
 - Matplotlib
 - Seaborn
 - KaggleHub
@@ -79,20 +78,3 @@ Steam Games Dataset from Kaggle.
 The dataset is updated regularly. Results may change when
 the notebook is executed using a newer dataset version.
 
-### Final Project Files
-
-- BUS3392A_Steam_Final.ipynb
-- BUS3392A_Steam_Report.pdf
-
-### Execution Instructions
-
-1. Open the final notebook in Google Colab.
-2. Follow the dataset import instructions.
-3. Select Runtime and Run all.
-4. Review the statistical tables, visualizations, and findings.
-
-### GitHub Collaboration
-
-Each group member contributed through an individual branch.
-Pull requests were used to review contributions, reconcile
-differences, and merge approved work into the main branch.
